@@ -1,8 +1,8 @@
 {
-  "version": "1.0.18",
-  "build_number": 19,
-  "apk_url": "https://github.com/rafpedia-creator/CH-CRM-Mobile-Releases/releases/download/v1.0.18/ClinicHub-CRM-v1.0.18-arm64.apk",
-  "sha256": "13985a5143ac74166a2a3d7ee2de221adf2353c37140a73aa2536c1201e29cb8",
-  "release_notes_id": "Pembaruan v1.0.18: kolaborasi beberapa CS pada satu percakapan, isolasi visibilitas chat dan pipeline per CS, filter pemantauan SPV/Pemilik, serta routing otomatis Dokter Utama pasien.",
-  "release_notes_en": "Update v1.0.18: multi-CS chat collaboration, per-CS chat and pipeline visibility isolation, SPV/Owner monitoring filter, and automatic Primary Doctor patient routing."
+  "version": "1.0.19",
+  "build_number": 20,
+  "apk_url": "https://github.com/rafpedia-creator/CH-CRM-Mobile-Releases/releases/download/v1.0.19/ClinicHub-CRM-v1.0.19-arm64.apk",
+  "sha256": "cf2d0552829c5e3f5a37d2b193dbb6d968489c452be09d10b3c242105713adac",
+  "release_notes_id": "Pembaruan v1.0.19: filter & input Dokter Utama langsung di tab Kontak, toggle Status Kehadiran (Sedang Libur) CS di Pengaturan, serta papan ranking KPI Closing, Omzet & Konversi CS di Ringkasan.",
+  "release_notes_en": "Update v1.0.19: Primary Doctor filter & picker directly in Contacts, CS On-Leave attendance toggle in Settings, and CS Closing, Revenue & Conversion KPI leaderboard in Summary."
 }
