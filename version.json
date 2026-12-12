@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
-  "build_number": 20,
-  "apk_url": "https://github.com/rafpedia-creator/CH-CRM-Mobile-Releases/releases/download/v1.0.19/ClinicHub-CRM-v1.0.19-arm64.apk",
-  "sha256": "cf2d0552829c5e3f5a37d2b193dbb6d968489c452be09d10b3c242105713adac",
-  "release_notes_id": "Pembaruan v1.0.19: filter & input Dokter Utama langsung di tab Kontak, toggle Status Kehadiran (Sedang Libur) CS di Pengaturan, serta papan ranking KPI Closing, Omzet & Konversi CS di Ringkasan.",
-  "release_notes_en": "Update v1.0.19: Primary Doctor filter & picker directly in Contacts, CS On-Leave attendance toggle in Settings, and CS Closing, Revenue & Conversion KPI leaderboard in Summary."
+  "version": "1.0.20",
+  "build_number": 21,
+  "apk_url": "https://github.com/rafpedia-creator/CH-CRM-Mobile-Releases/releases/download/v1.0.20/ClinicHub-CRM-v1.0.20-arm64.apk",
+  "sha256": "e3e9fae085f7ffa3be705a364f15bb7eac34eedeb92b44f3efb9ad968f052507",
+  "release_notes_id": "Pembaruan v1.0.20: input jam & durasi appointment custom serta edit jadwal, pengajuan & persetujuan Void appointment (Owner/Manager), filter Pengingat Janji & tombol Buat Draf AI Follow-Up manual di Inbox, plus konteks draf awal ke Saran AI.",
+  "release_notes_en": "Update v1.0.20: custom appointment arrival time & duration and schedule editing, appointment Void request & Owner/Manager approval, Appointment Reminders filter & on-demand Follow-Up AI draft button in Inbox, plus composer draft context for AI Reply Suggestions."
 }
